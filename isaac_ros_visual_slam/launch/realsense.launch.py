@@ -47,7 +47,7 @@ def generate_launch_description():
             'accel_fps': 200,
             'unite_imu_method': 2,
             # --- Depth tuning ---
-            'depth_module.visual_preset': 4,            # Default — best overall (user tested)
+            'depth_module.visual_preset': 1,            # 1 = Default (4 = High Density); sizing is calibrated for 1
             'depth_module.enable_auto_exposure': True,   # let camera adapt to scene
             'depth_module.gain': 16,                    # lowest gain = least noise
             'depth_module.hdr_enabled': False,          # HDR OFF — causes flicker on D405 (alternating exposures)
